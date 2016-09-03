@@ -1,6 +1,6 @@
 # Submitting Issues
 
-Before submitting new issues please check the wiki and search the issues list to see if someone hasn't already opened the same issue. Labels should be used as a way to categorize the type of the issue, check out the list of labels available [here](https://github.com/samdmarshall/pylocalizer/labels).
+Before submitting new issues please check the wiki and search the issues list to see if someone hasn't already opened the same issue. Labels should be used as a way to categorize the type of the issue, check out the list of labels available [here](https://github.com/samdmarshall/nslocalizer/labels).
 
 
 ## Bug Reports

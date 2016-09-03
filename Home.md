@@ -1,1 +1,1 @@
-Welcome to the pylocalizer wiki!
+Welcome to the nslocalizer wiki!
